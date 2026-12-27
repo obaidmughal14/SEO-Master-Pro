@@ -186,8 +186,9 @@ in git.
   real domain.
 - Add your real domain to `CSRF_TRUSTED_ORIGINS` and `ALLOWED_HOSTS` in
   `backend/seo_master_pro/settings.py`.
-- `backend/common/cities_data/cities.csv` is the city dataset used by the
-  importer in `backend/common/cities_data/importer.py`.
+- The city dataset ships as `backend/common/cities_data/cities.part1.csv`
+  to `cities.part5.csv` (GitHub upload limits); the importer reads the
+  parts in order, or rebuild one file with `cat cities.part*.csv > cities.csv`.
 - Business-logic documentation for every admin and user flow lives in
   `docs/business-logic/`.
 
